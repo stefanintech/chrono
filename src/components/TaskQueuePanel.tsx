@@ -7,7 +7,7 @@ interface TaskQueuePanelProps {
   activeTaskId: string | null;
   cursorTaskId: string | null;
   todayCompletedLogs: readonly SessionLog[];
-  inputRef: React.RefObject<HTMLInputElement | null>;
+  inputRef: React.RefObject<HTMLInputElement>;
   onAddTask: (title: string, category: TaskCategory, estimatedPomodoros: number) => void;
   onSelectActiveTask: (taskId: string) => void;
   onSetCursorTask: (taskId: string | null) => void;
